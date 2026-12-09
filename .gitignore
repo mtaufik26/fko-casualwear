@@ -8,6 +8,10 @@
 /blueprint/
 *.blueprint.md
 
+# duplicate root i18n & dev generator scripts (duplikat messages/ dan skrip generator aset)
+/messages/
+/scripts/
+
 # unfinished FKO Assets Blueprint folders & master-coded files (aset blueprint yang belum dipakai di website)
 # catatan: brand/official/, products/, categories/, collections/, campaign/, fallback/ tetap dipertahankan karena sedang digunakan di website
 /public/images/models/
