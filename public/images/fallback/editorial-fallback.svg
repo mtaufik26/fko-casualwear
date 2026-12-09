@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="100%" height="100%" fill="#F5F5F5"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#E5E5E5" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <!-- Brand Wordmark -->
+    <text x="600" y="350" font-size="28" font-weight="700" letter-spacing="8" fill="#171717">FKO</text>
+    
+    <!-- Title -->
+    <text x="600" y="400" font-size="18" font-weight="600" fill="#171717">Editorial Visual</text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="430" font-size="14" fill="#525252">FKO Editorial</text>
+    
+    <!-- Badge -->
+    <rect x="530" y="470" width="140" height="24" rx="2" fill="#171717"/>
+    <text x="600" y="486" font-size="10" font-weight="600" letter-spacing="1.5" fill="#FFFFFF">FALLBACK</text>
+  </g>
+</svg>

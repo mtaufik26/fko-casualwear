@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100" fill="none" role="img" aria-label="FKO Wordmark Design 03 — Tailored Stencil Pattern">
+  <!-- Stencil F: vertical stem + detached precision-cut arms -->
+  <path d="M52 24 H61.5 V76 H52 V24 Z" fill="#171717" />
+  <path d="M66.5 24 H94 V32.5 H66.5 V24 Z" fill="#171717" />
+  <path d="M66.5 46 H88 V54.5 H66.5 V46 Z" fill="#171717" />
+
+  <!-- Stencil K: crisp stem separated from diagonal wedge by seam gap -->
+  <path d="M148 24 H157.5 V76 H148 V24 Z" fill="#171717" />
+  <path d="M162.5 47 L187.5 24 H200 L170.5 50 L201 76 H188 L162.5 53 V47 Z" fill="#171717" />
+
+  <!-- Stencil O: split cleanly along center vertical tailor's axis -->
+  <path d="M273 23.2 V32 C264.5 32.8 259.5 40 259.5 50 C259.5 60 264.5 67.2 273 68 V76.8 C259.5 76 250 65.5 250 50 C250 34.5 259.5 24 273 23.2 Z" fill="#171717" />
+  <path d="M279 23.2 C292.5 24 302 34.5 302 50 C302 65.5 292.5 76 279 76.8 V68 C287.5 67.2 292.5 60 292.5 50 C292.5 40 287.5 32.8 279 32 V23.2 Z" fill="#171717" />
+</svg>

@@ -1,0 +1,63 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# blueprint & design documentation (dokumen / folder rancangan website & asset blueprint)
+/blueprint/
+*.blueprint.md
+
+# unfinished FKO Assets Blueprint folders & master-coded files (aset blueprint yang belum dipakai di website)
+# catatan: brand/official/, products/, categories/, collections/, campaign/, fallback/ tetap dipertahankan karena sedang digunakan di website
+/public/images/models/
+/public/images/lookbook/
+/public/images/**/FKO-*
+/public/images/brand/brand-system-preview.png
+
+# testing & test configurations (pengujian / tes website)
+/tests/
+/coverage/
+/playwright-report/
+/test-results/
+vitest.config.ts
+playwright.config.ts
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# next.js build output
+/.next/
+/out/
+/build
+/dist
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# local environment files
+.env*.local
+.env
+.env.development
+.env.test
+.env.production
+!.env.example
+
+# typescript cache
+*.tsbuildinfo
+
+# editor / OS artifacts
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+.idea/
+.vscode/

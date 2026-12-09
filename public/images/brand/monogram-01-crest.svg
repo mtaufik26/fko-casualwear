@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" role="img" aria-label="FKO Monogram Design 01 — Urban Geometric Interlock">
+  <defs>
+    <!-- Crisp weave knockout applied to K where K's legs weave behind the intact O ring -->
+    <mask id="fko-m1-k-cut">
+      <rect width="240" height="240" fill="#ffffff" />
+      <circle cx="164" cy="142" r="40" stroke="#000000" stroke-width="20" fill="none" />
+    </mask>
+  </defs>
+
+  <!-- Letter F (upper-left): architectural roof bar canopies cleanly over K's stem -->
+  <path d="M32 48 H120 V60 H44 V93 H70 V105 H44 V152 H32 V48 Z" fill="#171717" />
+
+  <!-- Letter K (center-stepped): nestled beneath F's roof, legs weaving into O -->
+  <path d="M82 72 H94 V176 H82 V72 Z" fill="#171717" />
+  <path d="M94 116 L136 72 H152 L108 124 L152 176 H136 L94 128 V116 Z" fill="#171717" mask="url(#fko-m1-k-cut)" />
+
+  <!-- Letter O (lower-right): 100% unbroken geometric circle for instant legibility -->
+  <circle cx="164" cy="142" r="40" stroke="#171717" stroke-width="12" />
+</svg>
